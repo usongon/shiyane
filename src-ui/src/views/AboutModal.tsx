@@ -63,7 +63,7 @@ export default function AboutModal({
           </Typography.Text>
         </div>
         <span className="mono" style={{ fontSize: 10.5, color: token.colorTextTertiary, marginTop: 6 }}>
-          FSL-1.1-ALv2 License
+          MIT + NO CLAUDE License (MITNC-1.0)
         </span>
       </div>
     </Modal>

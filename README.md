@@ -1,5 +1,7 @@
 # 拾言 (Shiyane)
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 把视频变成带译文的 SRT/VTT 字幕，或把系统声音/麦克风变成实时字幕。本地桌面应用，支持 macOS 与 Windows。
 
 [English](README.en.md) · [下载最新版](https://github.com/usongon/shiyane/releases/latest)
@@ -112,4 +114,4 @@ src-ui/            # 前端（React + TypeScript + Ant Design）：
 
 ## 许可证
 
-[FSL-1.1-ALv2](LICENSE) — 个人使用、内部商用、教育与科研免费；将本软件用于竞争性产品或服务需获得授权。每个版本发布满两年后自动转为 Apache 2.0。
+当前源码版本采用 [MIT + NO CLAUDE License（MITNC-1.0）](LICENSE)。第 2 条将 Anthropic 及该条款界定的相关方排除在授权范围之外。独立第三方可依许可条款使用本软件，包括商业用途。第三方组件保留各自的许可，先前发布的版本继续适用各自原有的许可条款。

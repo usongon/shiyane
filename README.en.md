@@ -1,5 +1,7 @@
 # Shiyane (拾言)
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 Turn videos into bilingual SRT/VTT subtitles, or turn system audio/microphone into realtime subtitles. A local desktop app for macOS and Windows.
 
 [中文文档](README.md) · [Latest release](https://github.com/usongon/shiyane/releases/latest)
@@ -113,4 +115,4 @@ src-ui/            # Frontend (React + TypeScript + Ant Design):
 
 ## License
 
-[FSL-1.1-ALv2](LICENSE) — free for personal, internal commercial, educational and research use; using the software in a competing product or service requires a license. Each release automatically converts to Apache 2.0 two years after publication.
+This version of the source code is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). Section 2 excludes Anthropic and the related parties defined there. Independent third parties may use the software, including commercially, subject to the license terms. Third-party components retain their own licenses, and previously released versions remain under their original license terms.

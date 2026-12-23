@@ -3,6 +3,7 @@ name = "pick-up-sound-text"
 version = "0.0.7"
 authors = ["usong <zdhuntero@gmail.com>"]
 edition = "2024"
+license-file = "LICENSE"
 
 [dependencies]
 tauri = { version = "2.0", features = [] }
